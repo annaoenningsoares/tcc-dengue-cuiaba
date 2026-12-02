@@ -8,7 +8,7 @@ Material de reprodução do Trabalho de Conclusão de Curso de Rodrigo Rizzo dos
 | Pasta | O que tem |
 |---|---|
 | `codigo/` | Scripts em Python (numerados na ordem em que foram executados), a base processada e as tabelas de resultados (`.csv`) |
-| `codigo/base_completa.csv` | **Base processada usada no trabalho**: 661 semanas (SE 1/2014 a SE 34/2026), casos do InfoDengue (versão de 2/9/2026) e variáveis meteorológicas semanais da estação A901 do INMET |
+| `codigo/base_completa.csv` | **Base processada usada no trabalho**: 661 semanas (SE 1/2014 a SE 34/2026), casos, temperatura e umidade semanais do InfoDengue (versão de 2/9/2026) e precipitação semanal da estação A901 do INMET |
 | `codigo/dados_novos/` | Versão de 23/10/2026 do InfoDengue, usada só na análise de sensibilidade (script 45) e na demonstração operacional (scripts 43 e 44) |
 | `protocolos/` | Protocolos das análises posteriores à abertura do conjunto de teste, cada um registrado **antes** da execução |
 | `resumos/` | Saída em texto de cada etapa (números citados no TCC) |
@@ -17,7 +17,8 @@ Material de reprodução do Trabalho de Conclusão de Curso de Rodrigo Rizzo dos
 ## Fontes dos dados
 
 - Casos de dengue: InfoDengue (Cuiabá, código IBGE 5103403), versão de 2/9/2026; coluna-alvo `casos_est`.
-- Clima: INMET, estação automática A901 (Cuiabá), dados diários de 1/1/2013 a 31/8/2026, agregados por semana epidemiológica.
+- Temperatura média e umidade relativa média: InfoDengue, já agregadas por semana epidemiológica.
+- Precipitação: INMET, estação automática A901 (Cuiabá), arquivos históricos anuais com medições horárias, de 1/1/2013 a 31/8/2026. Chuva diária = soma das horas (dias com menos de 20 horas medidas descartados); chuva semanal = soma dos dias da semana epidemiológica (semanas com menos de 4 dias medidos descartadas).
 
 As quatro últimas semanas (SE 31 a 34/2026) são descartadas nas análises, por atraso de notificação.
 
@@ -26,7 +27,8 @@ As quatro últimas semanas (SE 31 a 34/2026) são descartadas nas análises, por
 | Script | Etapa | Seção do TCC |
 |---|---|---|
 | `colab_fase1_celula_unica.py`, `01_base_dados.py` | montagem da base semanal (InfoDengue) | 2.1 |
-| `colab_fase3b_inmet.py`, `02_corrigir_clima.py`, `03b_chuva.py` | clima do INMET, correção e precipitação | 2.1, 2.2 |
+| `02_corrigir_clima.py` | marca as semanas sem medição de temperatura e umidade (InfoDengue) | 2.2 |
+| `colab_fase3b_inmet.py`, `03b_chuva.py` | precipitação do INMET: horária → diária → semanal | 2.1, 2.2 |
 | `03_exploratoria.py` | análise exploratória, picos, correlações cruzadas, Figura 1 original | 3.1 |
 | `04_sir_sazonal.py`, `08` a `10`, `13` a `16` | ajuste do SIR sazonal e análises de apoio | 2.3, 3.2 |
 | `05_floresta.py` | referências ingênuas e floresta aleatória na validação | 2.4, 2.5 |
