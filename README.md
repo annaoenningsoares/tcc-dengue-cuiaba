@@ -44,6 +44,7 @@ As quatro últimas semanas (SE 31 a 34/2026) são descartadas nas análises, por
 | `43`, `44` | demonstração de uso operacional (não é avaliação) | — |
 | `45_sensibilidade_revisao.py` | sensibilidade à revisão dos dados (versão 23/10/2026) | 4 |
 | `49_figuras_tcc.py` | Figuras 1 e 3 do TCC | 3.1, 3.3.2 |
+| `51_variancia_climatologia.py` | variância da série explicada pela climatologia semanal | 3.1, 5 |
 | `12`, `39` | exportação da base para planilha e números de documentos de apoio | — |
 
 A numeração tem lacunas (06, 11, 26): esses scripts eram análises preliminares que não fazem parte do
