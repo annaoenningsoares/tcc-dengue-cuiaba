@@ -33,14 +33,14 @@ As quatro últimas semanas (SE 31 a 34/2026) são descartadas nas análises, por
 | `04_sir_sazonal.py`, `08` a `10`, `13` a `16` | ajuste do SIR sazonal e análises de apoio | 2.3, 3.2 |
 | `05_floresta.py` | referências ingênuas e floresta aleatória na validação | 2.4, 2.5 |
 | `07_avaliacao_final.py` | **avaliação final no conjunto de teste (16/9/2026)** | 3.3 |
-| `17` a `25`, `27`, `28` | análises de estabilidade nas sete dobras e variantes | 2.5, 2.6, material suplementar |
+| `17` a `25`, `27`, `28` | análises de estabilidade nas sete dobras e variantes | 2.5, 2.6, 3.4 |
 | `29_avaliacao_pos_teste.py` | avaliação complementar: climatologia, original com clima, V1 | 3.3 |
-| `30`, `31`, `32` | escala do alvo, XGBoost, calibração aninhada | material suplementar |
+| `30`, `31`, `32` | escala do alvo, XGBoost, calibração aninhada | 2.6, 3.4 |
 | `33_combinacao.py`, `34_risco_limiar.py`, `35_pos_teste_comb_risco.py` | combinação V1 + persistência e risco de limiar (dobras e teste) | 3.4 |
 | `36_sir_dobras.py` | SIR nas sete dobras | 3.4 |
 | `37_importancia_grupos.py` | importância por grupo de atributos | 3.3.2 |
 | `38_v1_clima.py`, `40_pos_teste_v1_clima.py` | V1 com clima (desenho 2×2) nas dobras e no teste | 3.3, 3.4 |
-| `41`, `42` | retirada do seno e cosseno; atributos de crescimento | material suplementar |
+| `41`, `42` | retirada do seno e cosseno; atributos de crescimento | 2.6, 3.4 |
 | `43`, `44` | demonstração de uso operacional (não é avaliação) | — |
 | `45_sensibilidade_revisao.py` | sensibilidade à revisão dos dados (versão 23/10/2026) | 4 |
 | `49_figuras_tcc.py` | Figuras 1 e 3 do TCC | 3.1, 3.3.2 |
